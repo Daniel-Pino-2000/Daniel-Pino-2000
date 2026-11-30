@@ -22,11 +22,10 @@ Kotlin · Jetpack Compose · Ktor · TypeScript · Python
 
 ## What I'm building
 
-**[TreasuredWord](https://github.com/Daniel-Pino-2000/TreasuredWord)** is an offline-first Android Bible app, now at v1.7 in Google Play closed testing and available in 10 languages. It has account sync through a Ktor + PostgreSQL backend I built and deployed, a home-screen widget, verse images, and an AI "Bible Helper" running on Cloudflare Workers AI. It's backed by 500+ unit tests and CI.<br>
-🚧 *Next: streaming AI answers, semantic verse search with pgvector, and the public Play Store launch.*
+**[TreasuredWord](https://github.com/Daniel-Pino-2000/TreasuredWord)** is an offline-first Android Bible app, live on [Google Play](https://play.google.com/store/apps/details?id=com.treasuredword.app) at v1.9 and available in 10 languages. It has account sync through a Ktor + PostgreSQL backend I built and deployed, licensed NASB/AMP versions, chapter audio, verse memorization, home-screen widgets, search by meaning on pgvector, and an AI "Bible Helper" on Cloudflare Workers AI that streams its answers. Embedding-based routing to reviewed topic guides raised the Helper's blind-graded Good answers from 45% to 85%. It's backed by 1,000+ unit tests and CI.
 
-**[CodeHired](https://github.com/Daniel-Pino-2000/CodeHired)** is a US tech-jobs aggregator with an Express 5 + TypeScript API and a React 19 web app.<br>
-🚧 *Next: ingesting jobs from Greenhouse, Lever, Ashby, Adzuna, USAJobs and JSearch on a schedule, plus full-text search, accounts and application tracking, deployed for $0 on Vercel + Turso.*
+**[CodeHired](https://github.com/Daniel-Pino-2000/CodeHired)** is a US tech-jobs aggregator with an Express 5 + TypeScript API and a React 19 web app. It ingests 11 sources every 6 hours on GitHub Actions (Greenhouse, Lever, Ashby, USAJobs, LinkedIn/Indeed listings via JSearch) with deduplication, and has accounts, saved jobs, application tracking and a candidate profile that ranks "Jobs for you", with 300+ tests in CI.<br>
+🚧 *Next: full-text search (SQLite FTS5) and $0 deployment on Vercel + Turso.*
 
 ## Tech I work with
 
