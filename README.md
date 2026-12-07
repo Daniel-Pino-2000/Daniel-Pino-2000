@@ -5,10 +5,10 @@
 **Software Engineer · Android & Full-Stack**<br>
 Kotlin · Jetpack Compose · Ktor · TypeScript · Python
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-portfolio--site--psi--sand.vercel.app-2563eb?style=flat-square)](https://portfolio-site-psi-sand.vercel.app/)
-[![Resume](https://img.shields.io/badge/Resume-PDF-1F3A5F?style=flat-square&logo=readdotcv&logoColor=white)](https://portfolio-site-psi-sand.vercel.app/Daniel_Pino_Resume.pdf)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Daniel_Pino-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daniel-pino-dev)
-[![Email](https://img.shields.io/badge/Email-pinoponedaniel%40gmail.com-333333?style=flat-square&logo=gmail&logoColor=white)](mailto:pinoponedaniel@gmail.com)
+[![Portfolio](assets/badges/portfolio.svg)](https://portfolio-site-psi-sand.vercel.app/)
+[![Resume](assets/badges/resume.svg)](https://portfolio-site-psi-sand.vercel.app/Daniel_Pino_Resume.pdf)
+[![LinkedIn](assets/badges/linkedin.svg)](https://www.linkedin.com/in/daniel-pino-dev)
+[![Email](assets/badges/email.svg)](mailto:pinoponedaniel@gmail.com)
 
 </div>
 
@@ -30,43 +30,43 @@ Kotlin · Jetpack Compose · Ktor · TypeScript · Python
 ## Tech I work with
 
 **Languages**<br>
-![Kotlin](https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Kotlin](assets/badges/kotlin.svg)
+![TypeScript](assets/badges/typescript.svg)
+![JavaScript](assets/badges/javascript.svg)
+![Python](assets/badges/python.svg)
+![Java](assets/badges/java.svg)
+![SQL](assets/badges/sql.svg)
+![C](assets/badges/c.svg)
+![C++](assets/badges/cpp.svg)
 
 **Mobile**<br>
-![Android](https://img.shields.io/badge/-Android-34A853?style=flat-square&logo=android&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/-Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
-![Room](https://img.shields.io/badge/-Room%2FSQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![WorkManager](https://img.shields.io/badge/-WorkManager-3DDC84?style=flat-square&logo=android&logoColor=black)
-![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Google Play](https://img.shields.io/badge/-Google_Play-414141?style=flat-square&logo=googleplay&logoColor=white)
+![Android](assets/badges/android.svg)
+![Jetpack Compose](assets/badges/jetpack-compose.svg)
+![Room](assets/badges/room.svg)
+![WorkManager](assets/badges/workmanager.svg)
+![Firebase](assets/badges/firebase.svg)
+![Google Play](assets/badges/google-play.svg)
 
 **Backend & Web**<br>
-![Ktor](https://img.shields.io/badge/-Ktor-087CFA?style=flat-square&logo=ktor&logoColor=white)
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/-Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/-Express-000000?style=flat-square&logo=express&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Vite](https://img.shields.io/badge/-Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/-Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Ktor](assets/badges/ktor.svg)
+![FastAPI](assets/badges/fastapi.svg)
+![Node.js](assets/badges/nodejs.svg)
+![Express](assets/badges/express.svg)
+![React](assets/badges/react.svg)
+![Vite](assets/badges/vite.svg)
+![Tailwind CSS](assets/badges/tailwind-css.svg)
+![PostgreSQL](assets/badges/postgresql.svg)
+![MySQL](assets/badges/mysql.svg)
 
 **AI, DevOps & Testing**<br>
-![Cloudflare Workers AI](https://img.shields.io/badge/-Workers_AI-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![Claude Code](https://img.shields.io/badge/-Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Render](https://img.shields.io/badge/-Render-000000?style=flat-square&logo=render&logoColor=white)
-![Vercel](https://img.shields.io/badge/-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Gradle](https://img.shields.io/badge/-Gradle-02303A?style=flat-square&logo=gradle&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Cloudflare Workers AI](assets/badges/cloudflare-workers-ai.svg)
+![Claude Code](assets/badges/claude-code.svg)
+![Docker](assets/badges/docker.svg)
+![GitHub Actions](assets/badges/github-actions.svg)
+![Render](assets/badges/render.svg)
+![Vercel](assets/badges/vercel.svg)
+![Gradle](assets/badges/gradle.svg)
+![Git](assets/badges/git.svg)
 
 ## Projects
 
