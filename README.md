@@ -15,6 +15,7 @@ Kotlin · Jetpack Compose · Ktor · TypeScript · Python
 ## About
 
 - 🎓 B.S. in Computer Science, Florida International University (August 2026), Magna Cum Laude, GPA 3.8
+- 💼 Interned as a Software Developer at Archangel Education + Technology (August to October 2026) on PixelEDU, a campus communications and device management platform: built its classroom screen-scheduling feature and Canva integration, fixed an API race condition with a request queue, and co-developed a Claude-powered assistant that turns requests into screen commands
 - 📜 Certifications: OutSystems Associate Developer (ODC), February 2026, and Professional Communications from Southwest Airlines, June 2026
 - 📱 I build and ship complete products: Android apps in Kotlin and Jetpack Compose, the backends behind them, and full-stack web apps
 - 🤖 I've shipped LLM features to real users, with versioned prompts, an evaluation harness and safety checks
@@ -56,6 +57,7 @@ Its Python job-search agent (FastAPI, MCP) has 5 tools and never saves anything 
 ![Node.js](assets/badges/nodejs.svg)
 ![Express](assets/badges/express.svg)
 ![React](assets/badges/react.svg)
+![Next.js](assets/badges/nextjs.svg)
 ![Vite](assets/badges/vite.svg)
 ![Tailwind CSS](assets/badges/tailwind-css.svg)
 ![PostgreSQL](assets/badges/postgresql.svg)
@@ -68,6 +70,7 @@ Its Python job-search agent (FastAPI, MCP) has 5 tools and never saves anything 
 ![MCP](assets/badges/mcp.svg)
 ![Claude Code](assets/badges/claude-code.svg)
 ![Docker](assets/badges/docker.svg)
+![AWS](assets/badges/aws.svg)
 ![GitHub Actions](assets/badges/github-actions.svg)
 ![Render](assets/badges/render.svg)
 ![Vercel](assets/badges/vercel.svg)
